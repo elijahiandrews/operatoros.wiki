@@ -4,21 +4,23 @@ Welcome to the operatoros wiki!
 
 ## Overview
 
-**Operator OS** is a multi-tenant execution system built to turn incoming operational work into measurable business results.
+**Operator OS** is a fully automated AP execution system built to turn incoming invoices and emails into measurable business results.
 
-It is not meant to be another CRM, task board, or AI chat layer. The purpose of Operator OS is to **run recurring business workflows**, push them toward completion, and involve humans only when real judgment is needed.
+It is not a CRM, task board, or AI chat layer. 
+The purpose of Operator OS is to run fully automated workflows, reduce fraud, and involve humans only when payment is required for compliance. 
 
 At its core, Operator OS is designed to:
 
 - detect incoming work or opportunities
 - determine what type of case it is
 - trigger the correct workflow automatically
-- gather missing information
+- gather missing information if possible
 - follow up without being told
-- escalate only when necessary
+- escalate when necessary
 - complete the loop to a measurable outcome
+- provide customer service and track client relationships
 
-The product vision is a system that handles operational work across multiple business domains while keeping each client’s data fully isolated.
+The product vision is a system that handles operational work across multiple business verticals while keeping each client’s data fully isolated.
 
 ---
 
