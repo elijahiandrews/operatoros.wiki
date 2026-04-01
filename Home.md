@@ -1,1 +1,1 @@
-Welcome to the operatoros wiki!
+Welcome to the OperatorOS wiki!
