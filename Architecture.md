@@ -2,26 +2,19 @@ Operator OS is structured as a shared core platform with isolated tenant environ
 
 System layers
 1. Intake Layer
+
 Receives work from sources such as: forms, emails, portal events, uploads, APIs and webhooks, voice or call-based workflows, and manual entry
 
 2. Classification Layer
-Determines:
 
-case type
-workflow type
-priority
-required data
-whether the case can proceed automatically
+Determines: case type, workflow type, priority, required data, whether the case can proceed automatically
+
 3. Workflow Engine
-Runs the selected process by:
 
-assigning state
-moving cases through steps
-triggering actions
-updating status
-enforcing rules
-handling retries and follow-up
+Runs the selected process by: assigning state, moving cases through steps, triggering actions, updating status, enforcing rules, handling retries, & following up
+
 4. Missing Information Engine
+
 Detects missing inputs and automatically:
 
 requests documents
