@@ -2,15 +2,8 @@ Operator OS is structured as a shared core platform with isolated tenant environ
 
 System layers
 1. Intake Layer
-Receives work from sources such as:
+Receives work from sources such as: forms, emails, portal events, uploads, APIs and webhooks, voice or call-based workflows, and manual entry
 
-forms
-emails
-portal events
-uploads
-APIs and webhooks
-manual entry
-future voice or call-based workflows
 2. Classification Layer
 Determines:
 
