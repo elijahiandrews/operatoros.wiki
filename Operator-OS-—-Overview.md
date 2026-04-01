@@ -4,19 +4,18 @@ Welcome to the operatoros wiki!
 
 ## Overview
 
-**Operator OS** is a fully automated AP execution system built to turn incoming invoices and emails into measurable business results.
+**Operator OS** is an AI‑driven AP workflow engine designed to automate workflows, reduce fraud, and involve humans only when payment is necessary.
 
 It is not a CRM, task board, or AI chat layer. 
-The purpose of Operator OS is to run fully automated workflows, reduce fraud, and involve humans only when payment is required for compliance. 
 
 At its core, Operator OS is designed to:
 
-- detect incoming work or opportunities
+- detect incoming invoices
 - determine what type of case it is
 - trigger the correct workflow automatically
-- gather missing information if possible
-- follow up without being told
-- escalate when necessary
+- gather missing information 
+- follow up without being prompted
+- escalate when necessary without being prompted
 - complete the loop to a measurable outcome
 - provide customer service and track client relationships
 
