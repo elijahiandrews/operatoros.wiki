@@ -1,6 +1,4 @@
-Problem
-
-Most businesses do not fail because they lack software. They fail because work breaks between intake and completion.
+Most businesses do not fail or grow slowly because they lack software. They fail because workflow breaks down between intake and completion.
 
 Common problems include:
 
