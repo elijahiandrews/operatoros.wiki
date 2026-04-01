@@ -15,25 +15,12 @@ Runs the selected process by: assigning state, moving cases through steps, trigg
 
 4. Missing Information Engine
 
-Detects missing inputs and automatically:
+Detects missing inputs and automatically: requests documents, requests clarifications, reminds counterparties & follows up until requirements are met or escalation is needed
 
-requests documents
-requests clarifications
-reminds counterparties
-follows up until requirements are met or escalation is needed
 5. Decision / Escalation Layer
-Routes cases to humans only when:
 
-confidence is low
-rules conflict
-thresholds are hit
-approvals are needed
-judgment cannot be safely automated
+Routes cases to humans only when: approvals are needed, judgment cannot be safely automated
+
 6. Completion / Outcome Layer
-Closes the loop by recording:
 
-case result
-business result
-turnaround time
-value created, recovered, or protected
-workflow performance metrics
+Closes the loop by recording:case result, business result, turnaround time, value created, recovered, or protected, & workflow performance metrics
