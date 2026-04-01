@@ -1,4 +1,5 @@
 Problem
+
 Most businesses do not fail because they lack software. They fail because work breaks between intake and completion.
 
 Common problems include:
