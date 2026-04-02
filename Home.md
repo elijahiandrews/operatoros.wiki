@@ -1,6 +1,15 @@
 Welcome to the OperatorOS wiki!
 
-OperatorOS helps service businesses recover revenue by automatically pushing mundane work from intake to completion.”
+**Operator OS helps businesses recover money, accelerate cash flow, and reduce manual operational drag by automatically moving high-friction workflows from intake to resolution.**
+
+- recover more revenue from denied claims
+- reduce invoice processing delays and exceptions
+- close more operational cases without added headcount
+- improve turnaround time in high-friction service workflows
+- reduce manual follow-up load across repetitive back-office work
+
+
+## Overview
 
 **Operator OS is an agentic execution system, A.E.S. for service businesses.** 
 
@@ -98,13 +107,7 @@ Examples include:
 
 ## Initial Positioning
 
-The product should not be sold as “AI for operations” in a vague sense. It should be sold around a specific operational outcome.
-
-The strongest framing is:
-
 **Operator OS helps businesses recover money, accelerate cash flow, and reduce manual operational drag by automatically moving high-friction workflows from intake to resolution.**
-
-That means the product story should begin with a wedge, not a platform claim.
 
 Examples of wedge positioning:
 
