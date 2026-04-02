@@ -100,8 +100,6 @@ Examples include:
 - insurance and documentation-heavy process work
 - ecommerce exception handling and operational recovery workflows
 
-Over time, Operator OS can support many verticals. But it should win first where the economic value is obvious and provable.
-
 ## Initial Positioning
 
 The product should not be sold as “AI for operations” in a vague sense. It should be sold around a specific operational outcome.
