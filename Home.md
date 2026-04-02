@@ -1,8 +1,8 @@
 Welcome to the OperatorOS wiki!
 
-# Operator OS — Overview
+OperatorOS helps service businesses recover revenue by automatically pushing mundane work from intake to completion.”
 
-**Operator OS is an execution system for service businesses.** 
+**Operator OS is an agentic execution system, A.E.S. for service businesses.** 
 
 It detects incoming work, identifies what needs to happen, runs the right workflow, follows up automatically, escalates only when human judgment is actually needed, and pushes each case to a measurable business result.
 
@@ -12,8 +12,6 @@ It is not a chatbot.
 It is not a CRM.  
 It is not just a dashboard.  
 It is not a task manager.
-
-**It is an operating layer that moves operational work from intake to outcome.**
 
 ## The Problem
 
