@@ -4,8 +4,13 @@ Welcome to the operatoros wiki!
 
 ## Overview
 
-**Operator OS** is an AI‑driven AP workflow engine designed to automate workflows, reduce fraud, and involve humans only when payment is necessary.
+OperatorOS is a full-stack background operations system that executes routine business work end-to-end, routes true exceptions to humans, preserves a complete audit trail, and improves safely over time.
 
+OperatorOS is not a chatbot.
+OperatorOS is not a dashboard-only analytics tool.
+OperatorOS is not a loose set of automations.
+
+OperatorOS is an execution system.
 It is not a CRM, task board, or AI chat layer. 
 
 At its core, Operator OS is designed to:
@@ -13,11 +18,10 @@ At its core, Operator OS is designed to:
 - detect incoming invoices
 - determine what type of case it is
 - trigger the correct workflow automatically
-- gather missing information 
+- gather and report missing information
 - follow up without being prompted
-- escalate when necessary without being prompted
-- complete the loop to a measurable outcome
-- provide customer service and track client relationships
+- escalate when necessary
+- complete the loop to a measurable outcome in cash collected
 
 The product vision is a system that handles operational work across multiple business verticals while keeping each client’s data fully isolated.
 
@@ -25,7 +29,7 @@ The product vision is a system that handles operational work across multiple bus
 
 ## Problem
 
-Most businesses do not fail because they lack software. They fail because work breaks between intake and completion.
+Most businesses do not struggle because they lack software. They fail because work breaks down between intake and completion.
 
 Common problems include:
 
@@ -132,7 +136,7 @@ Closes the loop by recording:
 
 Operator OS must be built for scale from the start.
 
-The goal is to support **1,500+ clients and beyond** without clients seeing each other’s data or operational state.
+The vision is to support **1,500+ clients and beyond** without clients seeing each other’s data or operational state.
 
 ### Requirements
 
@@ -246,8 +250,6 @@ Each client should feel like they are using software built for their industry, e
 
 ## What Operator OS Is Not
 
-To keep the product focused, Operator OS should not be framed as:
-
 - a generic CRM
 - a task manager with AI features
 - a chatbot product
@@ -255,9 +257,7 @@ To keep the product focused, Operator OS should not be framed as:
 - a note-taking layer
 - a dashboard-only analytics tool
 
-Those may be supporting components, but they are not the product’s core value.
-
-**Better framing:**
+**Accurate Description:**
 
 - execution platform
 - workflow operating system
