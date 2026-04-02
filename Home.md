@@ -5,6 +5,7 @@ Welcome to the OperatorOS wiki!
 ## What It Is
 
 **Operator OS is an execution system for service businesses.** 
+
 It detects incoming work, identifies what needs to happen, runs the right workflow, follows up automatically, escalates only when human judgment is actually needed, and pushes each case to a measurable business result.
 
 Most business software stops at visibility, organization, or communication. Operator OS is built to finish the work.
