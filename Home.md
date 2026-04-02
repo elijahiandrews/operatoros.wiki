@@ -292,20 +292,6 @@ In that future state, Operator OS becomes the system that:
 
 The result is a business that can operate with more consistency, more scale, and less dependence on human memory and follow-up.
 
-## Strategic Direction
-
-Operator OS should be built as a platform, but sold through a wedge.
-
-That means:
-
-- choose one painful workflow first
-- tie it to one clear economic metric
-- prove value in one buyer context
-- build repeatability
-- then expand into adjacent workflows and verticals
-
-The platform story matters later. The wedge story wins first.
-
 ## Bottom Line
 
 **Operator OS is software that gets operational work done.**
