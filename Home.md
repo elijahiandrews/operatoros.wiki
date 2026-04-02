@@ -290,7 +290,7 @@ In that future state, Operator OS becomes the system that:
 - surfaces only meaningful exceptions
 - keeps the organization moving without constant manual coordination
 
-The result is a business that can operate with more consistency, more scale, and less dependence on human memory and follow-up.
+The result is a business that can operate with more consistency, more scale, and less dependence on human memory.
 
 ## Bottom Line
 
