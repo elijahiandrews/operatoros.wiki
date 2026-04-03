@@ -70,9 +70,10 @@ The goal is simple:
 
 Businesses do not need another place to look at work. They need a system that reliably moves work forward.
 
-Operator OS is based on a simple belief:
+Operator OS is designed based on a simple belief:
 
-**The highest-value software in operations will not just organize tasks. It will execute repeatable business processes to completion.**
+**The highest-value software in operations will not just organize tasks. 
+It will execute repeatable business processes to completion with precision.**
 
 That means the product must be able to:
 
