@@ -11,7 +11,7 @@ Welcome to the OperatorOS wiki!
 
 ## Overview
 
-**Operator OS is an agentic operations system, A.O.S. for service businesses.** 
+**Operator OS is an agentic operations system for service businesses.** 
 
 It detects incoming work, identifies what needs to happen, runs the right workflow, follows up automatically, escalates only when human judgment is actually needed, creates an audit trail, and pushes each case to a measurable business result.
 
