@@ -1,6 +1,6 @@
 Welcome to the OperatorOS wiki!
 
-**Operator OS helps businesses recover money, accelerate cash flow, and reduce manual operational drag by automatically moving high-friction workflows from intake to resolution.**
+**OperatorOS is an agentic operations system that helps businesses recover money, accelerate cash flow, and reduce manual operational drag by automatically moving high-friction workflows from intake to resolution.**
 
 - recover more revenue from denied claims
 - reduce invoice processing delays and exceptions
@@ -10,8 +10,6 @@ Welcome to the OperatorOS wiki!
 
 
 ## Overview
-
-**Operator OS is an agentic operations system for service businesses.** 
 
 It detects incoming work, identifies what needs to happen, runs the right workflow, follows up automatically, escalates only when human judgment is actually needed, creates an audit trail, and pushes each case to a measurable business result.
 
@@ -37,11 +35,9 @@ The real breakdown usually looks like this:
 
 Most existing tools help teams **track** work. Very few tools help teams **complete** work.
 
-That is the gap Operator OS is designed to fill.
-
 ## What Operator OS Does
 
-Operator OS takes operational work through a closed loop:
+OperatorOS takes work data through a closed loop:
 
 1. **Detect incoming work**  
    Ingest from forms, email, portals, documents, spreadsheets, APIs, and internal systems.
@@ -59,7 +55,7 @@ Operator OS takes operational work through a closed loop:
    Send exceptions to a human when judgment, approval, or risk review is actually required.
 
 6. **Complete the loop to a business result**  
-   Push the case to a measurable outcome such as cash collected, denial resolved, invoice processed, load covered, claim advanced, or order exception closed.
+   Push each case to a measurable outcome such as cash collected, denial resolved, invoice processed, load covered, claim advanced, or order exception closed.
 
 The goal is simple:
 
@@ -69,7 +65,7 @@ The goal is simple:
 
 Businesses do not need another place to look at work. They need a system that reliably moves work forward.
 
-Operator OS is designed based on a simple belief:
+OperatorOS is designed based on a simple belief:
 
 **The highest-value software in operations will not just organize tasks. 
 It will execute repeatable business processes to completion with precision.**
@@ -86,7 +82,7 @@ That means the product must be able to:
 
 ## Who It Is For
 
-Operator OS is for businesses where important work is:
+OperatorOS is for businesses where important work is:
 
 - repetitive but not trivial
 - operationally messy
@@ -110,11 +106,11 @@ Examples include:
 
 ### CRM
 
-A CRM stores relationship and pipeline data. Operator OS executes operational workflows.
+A CRM stores relationship and pipeline data. OperatorOS completes operational workflows.
 
 ### Task management software
 
-Task tools help people track what needs to be done. Operator OS does the work.
+Task tools help people track what needs to be done. OperatorOS does the work.
 
 ### Chatbots
 
