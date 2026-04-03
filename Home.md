@@ -11,11 +11,9 @@ Welcome to the OperatorOS wiki!
 
 ## Overview
 
-**Operator OS is an agentic execution system, A.E.S. for service businesses.** 
+**Operator OS is an agentic operations system, A.O.S. for service businesses.** 
 
-It detects incoming work, identifies what needs to happen, runs the right workflow, follows up automatically, escalates only when human judgment is actually needed, and pushes each case to a measurable business result.
-
-Most business software stops at visibility, organization, or communication. Operator OS is built to finish the work.
+It detects incoming work, identifies what needs to happen, runs the right workflow, follows up automatically, escalates only when human judgment is actually needed, creates an audit trail, and pushes each case to a measurable business result.
 
 It is not a chatbot.  
 It is not a CRM.  
@@ -24,7 +22,8 @@ It is not a task manager.
 
 ## The Problem
 
-Many businesses do not lose money because they lack data. They lose money because work sits unfinished between systems, inboxes, portals, spreadsheets, and people.
+Many businesses don't lose money because they lack data. 
+They lose money because work sits unfinished between systems, inboxes, portals, spreadsheets, and people.
 
 The real breakdown usually looks like this:
 
