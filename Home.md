@@ -114,19 +114,11 @@ A CRM stores relationship and pipeline data. Operator OS executes operational wo
 
 ### Task management software
 
-Task tools help people track what needs to be done. Operator OS helps the business actually get it done.
+Task tools help people track what needs to be done. Operator OS does the work.
 
 ### Chatbots
 
 Chatbots respond to prompts or conversations. Operator OS is workflow-driven and outcome-driven.
-
-### Dashboards and BI
-
-Dashboards show what happened. Operator OS helps drive what happens next.
-
-### RPA alone
-
-RPA can automate clicks. Operator OS is built to decide, route, follow up, escalate, and complete work across messy business processes.
 
 ## Product Principles
 
@@ -178,7 +170,7 @@ Identifies gaps, requests what is needed, and follows up automatically.
 
 ### Decision and escalation layer
 
-Routes exceptions to humans when confidence, policy, or risk rules require it.
+Routes exceptions to humans when policy or risk rules require it.
 
 ### Completion and outcome layer
 
@@ -205,44 +197,6 @@ Each client should have isolation for:
 The platform logic can be shared. The operational environment for each client must remain isolated.
 
 This is necessary not only for scale, but for trust.
-
-## What the MVP Must Prove
-
-The MVP does not need to prove the full platform vision. It needs to prove one thing:
-
-**that Operator OS can own a narrow operational workflow and produce a clear economic result.**
-
-A strong MVP should show that the system can:
-
-- ingest real incoming work
-- classify the case correctly
-- trigger the right workflow
-- identify missing inputs
-- follow up automatically
-- escalate exceptions cleanly
-- close the workflow to a measurable result
-- show the value created in reporting
-
-If the MVP cannot prove a business result, it is not yet the right MVP.
-
-## UI Philosophy
-
-The interface should feel like an operating console, not a generic admin panel.
-
-Users should be able to see:
-
-- what came in
-- what the system thinks it is
-- what workflow is running
-- what is missing
-- what is waiting
-- what needs human review
-- what has been completed
-- what financial or operational result was created
-
-The UI should make the system’s execution legible.
-
-It should not bury operators in menus, unnecessary configuration, or low-value data views.
 
 ## Success Metrics
 
