@@ -92,33 +92,32 @@ queue backlogs
 unresolved follow-up items
 Decides What Should Happen Next
 
-The system is not meant to stop at flagging an issue.
-
-It is being built to determine the appropriate prebuilt workflow path based on the current state of the case, the type of issue, and the available context.
-
 2. Drives Execution
 
-The system is being built to take repeatable operational actions automatically, including follow-up, routing, waiting, retrying, updating state, and surfacing blockers.
+Repeats operational actions automatically, including follow-up, routing, waiting, retrying, updating state, and surfacing blockers.
 
 3. Escalates True Exceptions
-
-Not every process should be fully autonomous.
 
 Operator OS is being built to identify where confidence is low, data is missing, or policy requires human involvement, and escalate accordingly.
 
 4. Reports outcomes from workflows
 
-The goal is not just to measure activity.
-
 The goal is to measure:
 
 Dollars saved
+
+
 What moved
+
 What stalled
+
 What was recovered
+
 What required intervention
+
 What improved over time
-System Architecture
+
+# System Architecture
 
 The current architecture is being built as a monorepo with separate frontend, API, workflow, and database layers.
 
