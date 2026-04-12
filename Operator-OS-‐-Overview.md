@@ -54,34 +54,28 @@ That works until volume increases, complexity rises, or people get busy.
 
 The result is predictable:
 
-work gets dropped
-follow-up becomes inconsistent
-exceptions sit unresolved
-cash is delayed
-teams work from fragmented context
-management sees the lag after the damage is done
+Work gets dropped
+Follow-up becomes inconsistent
+Exceptions sit unresolved
+Cash is delayed
+Teams work from a fragmented context
+Management sees the lag after the damage is done
 
 Operator OS is being built to reduce that gap between signal and execution.
 
-Product Definition
+# Product Definition
 
-Operator OS is an autonomous operations platform powered by an independent operational intelligence layer.
-
-The independent intelligence framing is the top-level concept.
-
-The platform framing is the grounded implementation.
+Operator OS is an autonomous operations platform powered by an autonomous operational intelligence layer.
 
 Together, that means:
 
-the system notices work
-the system evaluates what should happen
-the system pushes execution forward
-humans step in where judgment, approval, or exception handling is necessary
-leadership gets visibility into actual outcomes, not just activity
+The system notices work
+The system evaluates what should happen
+The system pushes execution forward
+Humans step in where judgment, approval, or exception handling is necessary
+Leadership gets visibility into actual outcomes, not just activity
 
-This gives the product a sharper identity than “workflow automation” while staying more credible than a vague “business AGI” claim.
-
-Current State of Development
+# Current State of Development
 
 Operator OS is currently in an early working foundation stage.
 
@@ -98,16 +92,13 @@ web dashboard scaffolding
 early reporting and analytics support
 Temporal-based workflow experimentation
 
-This means the system has moved beyond concept language alone. There is already a real technical base under the product direction.
-
 The current state is best summarized as:
 
-a real software foundation for an independent operational intelligence, with the core system primitives already in place and the next phase focused on durable execution, persistence, integrations, and measurable real-world results
+A real software foundation for an independent operational intelligence, with the core system primitives already in place and the next phase focused on durable execution, persistence, integrations, and measurable real-world results.
 
-What the System Does
-Detects Work
+# What the System Does
 
-Operator OS is being designed to receive or recognize operational signals from business systems and human inputs.
+1. Detects Work
 
 Examples include:
 
@@ -123,34 +114,35 @@ Decides What Should Happen Next
 
 The system is not meant to stop at flagging an issue.
 
-It is being built to determine the appropriate workflow path based on the current state of the case, the type of issue, and the available context.
+It is being built to determine the appropriate prebuilt workflow path based on the current state of the case, the type of issue, and the available context.
 
-Drives Execution
+2. Drives Execution
 
 The system is being built to take repeatable operational actions automatically, including follow-up, routing, waiting, retrying, updating state, and surfacing blockers.
 
-Escalates True Exceptions
+3. Escalates True Exceptions
 
 Not every process should be fully autonomous.
 
 Operator OS is being built to identify where confidence is low, data is missing, or policy requires human involvement, and escalate accordingly.
 
-Reports Outcomes
+4. Reports outcomes from workflows
 
 The goal is not just to measure activity.
 
 The goal is to measure:
 
-what moved
-what stalled
-what was recovered
-what required intervention
-what improved over time
+Dollars saved
+What moved
+What stalled
+What was recovered
+What required intervention
+What improved over time
 System Architecture
 
 The current architecture is being built as a monorepo with separate frontend, API, workflow, and database layers.
 
-Frontend
+# Frontend
 
 The frontend is a Next.js application used as the system’s operational interface.
 
@@ -181,7 +173,7 @@ audit
 
 This layer creates the structured interface between user-facing controls, workflows, and the persistence model.
 
-Database Layer
+# Database Layer
 
 The system uses Prisma as its ORM and has a structured schema for operational state.
 
@@ -200,67 +192,42 @@ AuditEvent
 Queue
 IntegrationAccount
 
-This is important because Operator OS is not being designed as a chat-first product. It is being designed as a persistent operational system with durable state.
+# Core System Concepts
 
-Workflow Direction
-
-Temporal has already been introduced as part of the workflow direction.
-
-This is a major part of the product thesis.
-
-Real operations are rarely single-step interactions. They often involve:
-
-waiting
-retrying
-checking status later
-escalating on timeout
-closing only when a result is confirmed
-
-Temporal supports the shift from simple CRUD logic into durable, long-running operational workflows.
-
-Core System Concepts
-Cases
-
-A case represents a business issue or opportunity that needs to be managed through a process.
+**Cases: A case represents a business issue or opportunity that needs to be managed through a process.**
 
 Examples:
 
-an invoice requiring recovery
+An invoice requiring recovery
 a denial requiring appeal
 a missing document workflow
 a routeable intake event
 an invoice exception
 a back-office processing issue
-Work Items
 
-A work item represents actionable operational work related to a case.
+**Work Items: A work item represents actionable operational work related to a case.**
 
 These are meant to be manageable by system logic, queue ownership, workflow status, and exception handling.
 
-Exceptions
-
-Exceptions are situations where the expected path breaks.
+**Exceptions: Exceptions are situations where the expected path breaks.**
 
 Operator OS is being built with the assumption that exceptions are normal, not edge cases. A serious operational system must know when to stop automating and surface the issue clearly.
 
-Approvals
-
-Some decisions should require oversight.
+**Approvals: Some decisions should require oversight.**
 
 Approvals create a controlled handoff between autonomous execution and human authority.
 
-Audit Events
+**Audit Events: Auditability is central to trust.**
 
-Auditability is central to trust.
-
-The system is being designed so meaningful actions can be traced:
+The system is being designed so that meaningful actions can be traced:
 
 what triggered the action
 what logic or state led to it
 what changed
 whether a human was involved
 what the outcome was
-Product Philosophy
+
+# Product Philosophy
 
 Operator OS is being built on five core ideas:
 
@@ -284,7 +251,7 @@ If the system takes action, the path should be inspectable.
 
 A system is not valuable because it did a lot. It is valuable because it resolved, recovered, completed, or improved something that matters.
 
-Current Use Case Direction
+# Current Use Case Direction
 
 Operator OS is being designed as a broad autonomous operations system, but the strongest current direction is around back-office execution and revenue recovery.
 
@@ -302,7 +269,7 @@ This is strategically important because these workflows have measurable pain, me
 
 That makes the product easier to validate and easier to sell.
 
-What Exists Today
+# What Exists Today
 
 As of the current build, Operator OS already has:
 
@@ -318,7 +285,7 @@ early long-running workflow experimentation
 
 This means the product is no longer just a conceptual brand or a presentation. There is real software under active development.
 
-What Does Not Exist Yet
+# What Does Not Exist Yet
 
 Operator OS is still early.
 
@@ -337,7 +304,7 @@ This distinction matters.
 
 The product direction is ambitious, but the current state should be described accurately: foundational, real, and promising, not finished.
 
-Engineering Priorities
+# Engineering Priorities
 
 The next major engineering priorities are:
 
@@ -371,7 +338,8 @@ time-to-resolution
 human interventions avoided
 workflow throughput
 backlog reduction
-Why This Could Matter
+
+# Why This Could Matter
 
 If built well, Operator OS becomes more than a point solution.
 
@@ -391,7 +359,7 @@ Management Leverage
 
 Give leadership direct visibility into what is happening, what is blocked, and what is actually getting resolved.
 
-For Investors
+# For Investors
 
 The core thesis is that there is a large gap between software that stores operational information and software that helps carry operations forward.
 
@@ -407,7 +375,7 @@ The strongest wedge is likely in domains where ROI is clear and fast, especially
 
 The independent operational intelligence framing matters because it suggests a category larger than workflow software, while the architecture keeps the product grounded in practical enterprise value.
 
-For Engineers
+# For Engineers
 
 Operator OS should be thought of as a long-term operational state machine, not as a thin analytics layer.
 
@@ -424,7 +392,7 @@ This is not meant to be “AI added to CRUD.”
 
 It is being built as durable operational software that can observe, decide, execute, and escalate within bounded business contexts.
 
-Current Summary
+# Current Summary
 
 Operator OS is currently an early but real foundation for an independent operational intelligence.
 
@@ -447,7 +415,3 @@ polished end-user experience across all use cases
 That is the current reality.
 
 The opportunity is not in pretending the system is already complete. The opportunity is in building the right foundation for software that does more than track operations and instead helps run them.
-
-One-Line Description
-
-Operator OS is an independent operational intelligence that turns business signals into execution.
