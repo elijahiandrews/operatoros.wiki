@@ -33,11 +33,11 @@ Very little software helps companies drive work to completion.
 
 That is the gap Operator OS is meant to fill.
 
-Calling it an “independent operational intelligence” is useful because the product is not just an automation chain, and it is not just business intelligence. The system is intended to perceive operational signals, reason about what matters, take action through workflows, and keep execution moving over time.
+Calling it “independent operations intelligence” is useful because the product is not just an automation chain and not just business intelligence. The system is intended to perceive operational signals, reason about what matters, take action through workflows, and keep execution moving over time.
 
 That said, this is not being presented as general artificial intelligence. It is a domain-focused system for business operations, especially back-office execution and revenue-related workflows.
 
-What Problem It Solves
+# What Problem It Solves
 
 Most businesses still run critical operations through a mix of:
 
