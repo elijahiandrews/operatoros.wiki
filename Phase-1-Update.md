@@ -1,6 +1,6 @@
 # Phase 1 Update
 
-Phase 1 proved the MVP execution loop.
+Phase 1 proved the workflow execution loop.
 
 This phase focused on showing that Operator OS could ingest work, create cases, run a basic operational workflow, track status, and surface progress through an operator-facing interface. It established the first end-to-end demonstration of the system managing real units of work.
 
