@@ -5,7 +5,7 @@
 
 ### What is Operator OS?
 
-Operator OS is a workflow-driven operations intelligence.
+Operator OS is a workflow-driven autonomous operations intelligence.
 
 It is being built to help businesses run repeatable operational processes with less manual effort and more consistency. Instead of only showing work on a screen, it is designed to actively coordinate what happens next.
 
