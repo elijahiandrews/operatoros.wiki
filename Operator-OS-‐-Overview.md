@@ -74,7 +74,7 @@ Temporal-based workflow experimentation
 
 The current state is best summarized as:
 
-A real software foundation for an independent operational intelligence, with the core system primitives already in place and the next phase focused on durable execution, persistence, integrations, and measurable real-world results.
+A software foundation for an independent operational intelligence, with the core system primitives already in place and the next phase focused on durable execution, persistence, integrations, and measurable real-world results.
 
 # What the System Does
 
