@@ -8,7 +8,7 @@ In its current state, Operator OS is an early working foundation for that vision
 
 # What It Is
 
-Operator OS is best described as an ## autonomous operations intelligence.
+Operator OS is best described as an # autonomous operations intelligence.
 
 That means it is being designed to:
 
