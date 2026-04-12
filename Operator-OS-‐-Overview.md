@@ -78,29 +78,13 @@ A software foundation for an independent operational intelligence, with the core
 
 # What the System Does
 
-Detects Work
-
-Examples include:
-
-unpaid invoices
-missing documents
-denials
-AP exceptions
-incomplete intake flows
-operational bottlenecks
-queue backlogs
-unresolved follow-up items
-Decides What Should Happen Next
+Detects Work: Unpaid invoices, missing documents, denials, AP exceptions, operational bottlenecks, queue backlogs, unresolved follow-up items.
 
 Drives Execution:
 
 Repeats operational actions automatically, including follow-up, routing, waiting, retrying, updating state, and surfacing blockers.
 
-Escalates True Exceptions:
-
-Operator OS is being built to identify where confidence is low, data is missing, or policy requires human involvement, and escalate accordingly.
-
-Reports outcomes from workflows:
+Reports outcomes from workflows in the following metrics:
 
 Dollars saved
 
@@ -110,7 +94,7 @@ What stalled
 
 What was recovered
 
-What required intervention
+What required human intervention
 
 What improved over time
 
