@@ -1,4 +1,4 @@
-# # Overview
+ # Overview
 
 Operator OS is an autonomous operations intelligence built to turn organizational signals into real-world execution.
 
@@ -6,9 +6,9 @@ This is not meant to be just another digital workspace, CRM overlay, or reportin
 
 In its current state, Operator OS is an early working foundation for that vision. It already includes core workflow architecture, structured operational data models, API modules, dashboard scaffolding, reporting direction, and workflow engine experimentation. It is not yet a production-complete operating layer, but the system is being designed from the start around real execution rather than passive visibility.
 
-What It Is
+# What It Is
 
-Operator OS is best described as an autonomous operations intelligence.
+Operator OS is best described as an ## autonomous operations intelligence.
 
 That means it is being designed to:
 
@@ -24,9 +24,7 @@ That means it is being designed to:
 
 This matters because most enterprise business software still stops at storage, visibility, or task creation.
 
-Operator OS is being built to move beyond that.
-
-# ### Why This Positioning
+Operator OS is built to move beyond that.
 
 Most software helps companies record work.
 
