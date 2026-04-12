@@ -1,6 +1,6 @@
  # Overview
 
-Operator OS is an autonomous operations intelligence built to turn organizational signals into real-world execution.
+Operator OS is an _**autonomous operations intelligence**_ built to turn organizational signals into real-world execution.
 
 This is not meant to be just another digital workspace, CRM overlay, or reporting tool. The goal is to create a software layer that does more than observe business operations. It should help run them.
 
