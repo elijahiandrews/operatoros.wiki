@@ -35,9 +35,14 @@ Operator OS is an enterprise operations platform powered by an autonomous operat
 Together, that means:
 
 The system notices work
+
+
 The system evaluates what should happen
+
 The system pushes execution forward
+
 Humans step in where judgment, approval, or exception handling is necessary
+
 Leadership gets visibility into actual outcomes, not just activity
 
 # Current State of Development
@@ -47,14 +52,24 @@ Operator OS is currently in an early working foundation stage.
 The current build includes:
 
 monorepo architecture
+
+
 structured database schema for operational entities
+
 API modules for key system objects
+
 case and work-item abstractions
+
 exception and approval models
+
 queue ownership concepts
+
 audit trail direction
+
 web dashboard scaffolding
+
 early reporting and analytics support
+
 Temporal-based workflow experimentation
 
 The current state is best summarized as:
