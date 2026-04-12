@@ -1,19 +1,25 @@
 
 # What Problem It Solves
 
-Most businesses still run critical operations through a mix of:
+**Most businesses still run critical operations through a mix of:**
 
 inboxes
+
 spreadsheets
+
 dashboards
+
 disconnected SaaS tools
+
 manual follow-up
+
 tribal knowledge
+
 people remembering what needs to happen next
 
 That works until volume increases, complexity rises, or people get busy.
 
-The result is predictable:
+**The result is predictable:**
 
 Work gets dropped
 Follow-up becomes inconsistent
@@ -22,11 +28,9 @@ Cash is delayed
 Teams work from a fragmented context
 Management sees the lag after the damage is done
 
-Operator OS is being built to reduce that gap between signal and execution.
-
 # Product Definition
 
-Operator OS is an autonomous operations platform powered by an autonomous operational intelligence layer.
+Operator OS is an enterprise operations platform powered by an autonomous operational intelligence layer.
 
 Together, that means:
 
