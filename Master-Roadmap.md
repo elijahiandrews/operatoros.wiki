@@ -1,9 +1,9 @@
 
 ## Vision
 
-**Operator OS is a governed execution system that detects operational work, decides what should happen next, communicates with real people across channels, escalates uncertainty, enforces ethical and business constraints, and drives measurable business outcomes.**
+**Operator OS is an autonomous operations system that detects operational work, decides what should happen next, communicates with real people across channels, escalates uncertainty, enforces ethical and business constraints, and drives measurable business outcomes.**
 
-It is not just:
+It is not:
 - a dashboard
 - a CRM
 - a chatbot
