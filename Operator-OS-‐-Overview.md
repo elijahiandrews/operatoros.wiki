@@ -12,7 +12,7 @@ In its current state, Operator OS is an early working foundation for that vision
 
 Operator OS is best described as an **autonomous operations intelligence.**
 
-That means it is being designed to:
+That means it is able to:
 
 - Detect incoming organizational work
 - Classify what work or issue it is
