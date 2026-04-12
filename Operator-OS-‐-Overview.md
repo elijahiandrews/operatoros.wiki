@@ -73,7 +73,7 @@ Detects Work: Unpaid invoices, missing documents, denials, AP exceptions, operat
 
 Drives Execution: Repeats operational actions automatically, including follow-up, routing, waiting, retrying, updating state, and surfacing blockers.
 
-Reports outcomes from workflows in the following metrics: Dollars saved, what moved, what stalled, what was recovered, what required human intervention, and what improved over time.
+Reports outcomes: Dollars saved, what moved, what stalled, what was recovered, what required human intervention, and what improved over time.
 
 # System Architecture
 
