@@ -1,18 +1,4 @@
 
-## Overview
-
-Operator OS is a workflow-driven _**autonomous operations intelligence**_ built to help businesses handle repetitive, high-value back-office work with more speed, consistency, and visibility.
-
-It is not just meant to store records. It is meant to move work forward by itself.
-
-The goal is to turn business operations into structured, trackable workflows that can:
-- detect incoming work
-- route it correctly
-- gather missing information
-- follow up automatically
-- escalate when human judgment is actually needed
-- close the loop to a measurable result
-
 ---
 
 ## Frequently Asked Questions
