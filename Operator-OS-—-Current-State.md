@@ -7,7 +7,7 @@ This is not meant to be just another digital workspace, CRM overlay, or reportin
 In its current state, Operator OS is an early working foundation for that vision. It already includes core workflow architecture, structured operational data models, API modules, dashboard scaffolding, reporting direction, and workflow engine experimentation. It is not yet a production-complete operating layer, but the system is being designed from the start around real execution rather than passive visibility.
 
 # 
-What It Is
+# What It Is
 
 Operator OS is best described as an **autonomous operations intelligence.**
 
