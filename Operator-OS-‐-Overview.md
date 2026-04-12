@@ -78,7 +78,7 @@ A software foundation for an independent operational intelligence, with the core
 
 # What the System Does
 
-1. Detects Work
+Detects Work
 
 Examples include:
 
@@ -92,20 +92,17 @@ queue backlogs
 unresolved follow-up items
 Decides What Should Happen Next
 
-2. Drives Execution
+Drives Execution:
 
 Repeats operational actions automatically, including follow-up, routing, waiting, retrying, updating state, and surfacing blockers.
 
-3. Escalates True Exceptions
+Escalates True Exceptions:
 
 Operator OS is being built to identify where confidence is low, data is missing, or policy requires human involvement, and escalate accordingly.
 
-4. Reports outcomes from workflows
-
-The goal is to measure:
+Reports outcomes from workflows:
 
 Dollars saved
-
 
 What moved
 
