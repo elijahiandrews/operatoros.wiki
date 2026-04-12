@@ -12,6 +12,7 @@ It is not:
 It is intended to become:
 - a work detection layer
 - a workflow execution layer
+- a revenue recovery layer
 - a communications layer
 - a human escalation layer
 - a policy and governance layer
