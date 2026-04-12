@@ -1,34 +1,32 @@
-Overview
+# # Overview
 
-Operator OS is an independent operational intelligence built to turn business signals into execution.
+Operator OS is an autonomous operations intelligence built to turn organizational signals into real-world execution.
 
-At a practical level, it is being built as an autonomous operations system that detects operational work, determines what should happen next, drives repeatable follow-up, escalates true exceptions, and tracks measurable outcomes.
-
-This is not meant to be just another dashboard, CRM overlay, or reporting tool. The goal is to create a software layer that does more than observe business operations. It should help run them.
+This is not meant to be just another digital workspace, CRM overlay, or reporting tool. The goal is to create a software layer that does more than observe business operations. It should help run them.
 
 In its current state, Operator OS is an early working foundation for that vision. It already includes core workflow architecture, structured operational data models, API modules, dashboard scaffolding, reporting direction, and workflow engine experimentation. It is not yet a production-complete operating layer, but the system is being designed from the start around real execution rather than passive visibility.
 
 What It Is
 
-Operator OS is best described as an independent operational intelligence.
+Operator OS is best described as an autonomous operations intelligence.
 
 That means it is being designed to:
 
-detect incoming operational work
-classify what kind of case or issue it is
-determine the correct next action
-trigger the right workflow
-continue follow-up without constant manual prompting
-request missing information
-escalate only when human judgment is actually needed
-complete the loop to a measurable result
-report what happened, what is blocked, and what was resolved
+- Detect incoming organizational work
+- Classify what work or issue it is
+- Determine the correct next action
+- Trigger the right workflow
+- Continue follow-up without constant manual prompting
+- Request missing information
+- Escalate only when human judgment is actually needed
+- Complete the loop to a measurable result
+- Report what happened, what is blocked, and what was resolved
 
-This matters because most business software still stops at storage, visibility, or task creation.
+This matters because most enterprise business software still stops at storage, visibility, or task creation.
 
 Operator OS is being built to move beyond that.
 
-Why This Positioning
+# ### Why This Positioning
 
 Most software helps companies record work.
 
